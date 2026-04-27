@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+  .navbar {
+    background-color: #333;
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .navbar li a {
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    display: block;
+    cursor: pointer;
+  }
+
+  .navbar li a:hover {
+    background-color: #555;
+  }
+
+  #content-box {
+    margin: 50px;
+    padding: 20px;
+    border: 2px solid #333;
+    font-size: 24px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+</style>
+</head>
+<body>
+
+<ul class="navbar">
+  <li><a onclick="changeText('Welcome to the Home Page!')">Home</a></li>
+  <li><a onclick="changeText('This is the About section.')">About</a></li>
+  <li><a onclick="changeText('Contact us at: email@example.com')">Contact</a></li>
+</ul>
+
+<div id="content-box">Click a link above to see the content!</div>
+
+<script>
+  function changeText(newText) {
+    document.getElementById('content-box').innerHTML = newText;
+  }
+</script>
+</body>
+</html>
